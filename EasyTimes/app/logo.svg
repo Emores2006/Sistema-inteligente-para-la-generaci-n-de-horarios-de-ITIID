@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="32" viewBox="0 0 168 32">
+  <rect x="1" y="3" width="26" height="26" rx="7" fill="#4F46E5"/>
+  <rect x="6" y="9" width="7" height="5" rx="1.5" fill="#FFFFFF"/>
+  <rect x="15" y="9" width="7" height="5" rx="1.5" fill="#C7D2FE"/>
+  <rect x="6" y="17" width="7" height="5" rx="1.5" fill="#C7D2FE"/>
+  <rect x="15" y="17" width="7" height="5" rx="1.5" fill="#FFFFFF"/>
+  <text x="36" y="22" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#111827">Easy<tspan fill="#4F46E5">Times</tspan></text>
+</svg>

@@ -1,0 +1,22 @@
+{
+  "schema": "easytimes/aulas",
+  "version": "1.0",
+  "descripcion": "Catálogo de aulas y laboratorios disponibles para el programa ITI.",
+  "fuente": "aulas.txt",
+  "tipos_aula": [
+    { "id": "salon_normal", "nombre": "Salón normal" },
+    { "id": "lab_computo", "nombre": "Laboratorio de computadoras" },
+    { "id": "lab_redes", "nombre": "Laboratorio de redes" }
+  ],
+  "aulas": [
+    { "id": "A-208", "edificio": "A", "tipo": "salon_normal", "capacidad": null },
+    { "id": "A-207", "edificio": "A", "tipo": "salon_normal", "capacidad": null },
+    { "id": "A-209", "edificio": "A", "tipo": "salon_normal", "capacidad": null },
+    { "id": "A-210", "edificio": "A", "tipo": "salon_normal", "capacidad": null },
+    { "id": "A-211", "edificio": "A", "tipo": "lab_computo", "capacidad": null },
+    { "id": "A-213", "edificio": "A", "tipo": "lab_computo", "capacidad": null },
+    { "id": "A-203", "edificio": "A", "tipo": "lab_computo", "capacidad": null },
+    { "id": "A-214", "edificio": "A", "tipo": "lab_computo", "capacidad": null },
+    { "id": "A-204", "edificio": "A", "tipo": "lab_redes", "capacidad": null }
+  ]
+}

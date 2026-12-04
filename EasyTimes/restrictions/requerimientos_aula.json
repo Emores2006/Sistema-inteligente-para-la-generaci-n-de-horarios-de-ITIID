@@ -1,0 +1,18 @@
+{
+  "schema": "easytimes/requerimientos_aula",
+  "version": "1.0",
+  "descripcion": "Qué tipo de aula necesita cada materia. Se compara por palabras clave contra el nombre normalizado de la materia (mayúsculas, sin acentos); gana la primera regla que coincide. modo 'requerido' = restricción dura; modo 'preferido' = criterio blando. SUPUESTO EDITABLE: el Excel de entrada no trae este dato.",
+  "reglas": [
+    { "contiene": ["REDES", "CONMUTACION", "ENRUTAMIENTO"], "tipo": "lab_redes", "modo": "preferido" },
+    {
+      "contiene": [
+        "PROGRAMACION", "ALGORITMOS", "BASES DE DATOS", "BASE DE DATOS", "APLICACIONES WEB",
+        "APLICACIONES MOVILES", "ESTRUCTURA DE DATOS", "INTELIGENCIA ARTIFICIAL",
+        "SEGURIDAD INFORMATICA", "HABILIDADES DIGITALES"
+      ],
+      "tipo": "lab_computo",
+      "modo": "preferido"
+    }
+  ],
+  "por_defecto": { "tipo": "salon_normal", "modo": "preferido" }
+}

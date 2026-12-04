@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+data/salidas/*
+!data/salidas/.gitkeep
+.claude/settings.local.json

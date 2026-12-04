@@ -1,0 +1,5724 @@
+{
+  "schema": "easytimes/instancia",
+  "version": "1.0",
+  "nombre": "ITIID",
+  "dias": [
+    {
+      "id": "LU",
+      "nombre": "Lunes"
+    },
+    {
+      "id": "MA",
+      "nombre": "Martes"
+    },
+    {
+      "id": "MI",
+      "nombre": "Miércoles"
+    },
+    {
+      "id": "JU",
+      "nombre": "Jueves"
+    },
+    {
+      "id": "VI",
+      "nombre": "Viernes"
+    }
+  ],
+  "bloques": [
+    {
+      "id": 1,
+      "inicio": "07:00",
+      "fin": "07:55"
+    },
+    {
+      "id": 2,
+      "inicio": "07:55",
+      "fin": "08:50"
+    },
+    {
+      "id": 3,
+      "inicio": "08:50",
+      "fin": "09:45"
+    },
+    {
+      "id": 4,
+      "inicio": "09:45",
+      "fin": "10:40"
+    },
+    {
+      "id": 5,
+      "inicio": "11:10",
+      "fin": "12:05"
+    },
+    {
+      "id": 6,
+      "inicio": "12:05",
+      "fin": "13:00"
+    },
+    {
+      "id": 7,
+      "inicio": "13:00",
+      "fin": "13:55"
+    },
+    {
+      "id": 8,
+      "inicio": "14:00",
+      "fin": "14:55"
+    },
+    {
+      "id": 9,
+      "inicio": "14:55",
+      "fin": "15:50"
+    },
+    {
+      "id": 10,
+      "inicio": "15:50",
+      "fin": "16:45"
+    },
+    {
+      "id": 11,
+      "inicio": "16:45",
+      "fin": "17:39"
+    },
+    {
+      "id": 12,
+      "inicio": "18:00",
+      "fin": "18:55"
+    },
+    {
+      "id": 13,
+      "inicio": "18:55",
+      "fin": "19:50"
+    },
+    {
+      "id": 14,
+      "inicio": "19:50",
+      "fin": "20:44"
+    }
+  ],
+  "recesos": [
+    {
+      "despues_de_bloque": 4,
+      "inicio": "10:40",
+      "fin": "11:10"
+    },
+    {
+      "despues_de_bloque": 11,
+      "inicio": "17:39",
+      "fin": "18:00"
+    }
+  ],
+  "turnos": {
+    "matutino": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "vespertino": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "aulas": [
+    {
+      "id": "A-208",
+      "tipo": "salon_normal",
+      "capacidad": null,
+      "edificio": "A"
+    },
+    {
+      "id": "A-207",
+      "tipo": "salon_normal",
+      "capacidad": null,
+      "edificio": "A"
+    },
+    {
+      "id": "A-209",
+      "tipo": "salon_normal",
+      "capacidad": null,
+      "edificio": "A"
+    },
+    {
+      "id": "A-210",
+      "tipo": "salon_normal",
+      "capacidad": null,
+      "edificio": "A"
+    },
+    {
+      "id": "A-211",
+      "tipo": "lab_computo",
+      "capacidad": null,
+      "edificio": "A"
+    },
+    {
+      "id": "A-213",
+      "tipo": "lab_computo",
+      "capacidad": null,
+      "edificio": "A"
+    },
+    {
+      "id": "A-203",
+      "tipo": "lab_computo",
+      "capacidad": null,
+      "edificio": "A"
+    },
+    {
+      "id": "A-214",
+      "tipo": "lab_computo",
+      "capacidad": null,
+      "edificio": "A"
+    },
+    {
+      "id": "A-204",
+      "tipo": "lab_redes",
+      "capacidad": null,
+      "edificio": "A"
+    }
+  ],
+  "docentes": [
+    {
+      "id": "Avilés",
+      "virtual": false,
+      "materias": {
+        "FUNDAMENTOS DE INTELIGENCIA ARTIFICIAL": 2,
+        "PROYECTO INTEGRADOR I": 4,
+        "COMUNICACION Y HABILIDADES DIGITALES": 5,
+        "TUTORIA": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        }
+      ]
+    },
+    {
+      "id": "Said",
+      "virtual": false,
+      "materias": {
+        "PROGRAMACION ORIENTADA A OBJETOS": 3,
+        "FUNDAMENTOS DE INTELIGENCIA ARTIFICIAL": 5,
+        "ESTRUCTURA DE DATOS": 4,
+        "TUTORIA": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        }
+      ]
+    },
+    {
+      "id": "Marco",
+      "virtual": false,
+      "materias": {
+        "DESARROLLO DE APLICACIONES MOVILES": 1,
+        "PROYECTO INTEGRADOR I": 3,
+        "TUTORIA": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        }
+      ]
+    },
+    {
+      "id": "Jorge",
+      "virtual": false,
+      "materias": {
+        "FORMULACION DE PROYECTOS DE TECNOLOGIA": 1,
+        "FUNDAMENTOS DE PROGRAMACION": 2,
+        "PROYECTO INTEGRADOR I": 4,
+        "TUTORIA": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        }
+      ]
+    },
+    {
+      "id": "Hiram",
+      "virtual": false,
+      "materias": {
+        "FUNDAMENTOS DE REDES": 1,
+        "PROYECTO INTEGRADOR I": 3,
+        "SEGURIDAD INFORMATICA": 5,
+        "TUTORIA": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "LU",
+          "bloque": 10
+        },
+        {
+          "dia": "LU",
+          "bloque": 11
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 10
+        },
+        {
+          "dia": "MA",
+          "bloque": 11
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 10
+        },
+        {
+          "dia": "MI",
+          "bloque": 11
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 10
+        },
+        {
+          "dia": "JU",
+          "bloque": 11
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 10
+        },
+        {
+          "dia": "VI",
+          "bloque": 11
+        }
+      ]
+    },
+    {
+      "id": "Fide",
+      "virtual": false,
+      "materias": {
+        "FUNDAMENTOS DE INTELIGENCIA ARTIFICIAL": 1,
+        "TOPICOS DE CALIDAD PARA EL DISENO DE SOFTWARE": 2,
+        "TUTORIA": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        }
+      ]
+    },
+    {
+      "id": "Humberto",
+      "virtual": false,
+      "materias": {
+        "APLICACIONES WEB": 1,
+        "BASES DE DATOS": 2,
+        "TUTORIA": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        }
+      ]
+    },
+    {
+      "id": "Israel",
+      "virtual": false,
+      "materias": {
+        "SEGURIDAD INFORMATICA": 1,
+        "FUNDAMENTOS DE REDES": 3,
+        "TUTORIA": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        }
+      ]
+    },
+    {
+      "id": "Mascorro",
+      "virtual": false,
+      "materias": {
+        "FISICA": 1,
+        "FUNDAMENTOS MATEMATICOS": 4,
+        "FUNDAMENTOS DE PROGRAMACION": 5
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        }
+      ]
+    },
+    {
+      "id": "Roberto",
+      "virtual": false,
+      "materias": {
+        "ANALISIS Y DISENO DE SOFTWARE": 2,
+        "BASES DE DATOS": 4,
+        "BASES DE DATOS EN LA NUBE": 5,
+        "APLICACIONES WEB": 1
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        }
+      ]
+    },
+    {
+      "id": "Ernesto",
+      "virtual": false,
+      "materias": {
+        "COMUNICACION Y HABILIDADES DIGITALES": 1,
+        "FUNDAMENTOS DE PROGRAMACION": 4,
+        "FUNDAMENTOS MATEMATICOS": 5,
+        "TUTORIA": 3,
+        "ANALISIS Y DISENO DE SOFTWARE": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "LU",
+          "bloque": 10
+        },
+        {
+          "dia": "LU",
+          "bloque": 11
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 10
+        },
+        {
+          "dia": "MA",
+          "bloque": 11
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 10
+        },
+        {
+          "dia": "MI",
+          "bloque": 11
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 10
+        },
+        {
+          "dia": "JU",
+          "bloque": 11
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 10
+        },
+        {
+          "dia": "VI",
+          "bloque": 11
+        }
+      ]
+    },
+    {
+      "id": "Diego",
+      "virtual": false,
+      "materias": {
+        "PROGRAMACION ORIENTADA A OBJETOS": 1,
+        "TOPICOS DE CALIDAD PARA EL DISENO DE SOFTWARE": 5,
+        "ESTRUCTURA DE DATOS": 2,
+        "ANALISIS Y DISENO DE SOFTWARE": 3,
+        "FUNDAMENTOS DE PROGRAMACION": 2,
+        "TUTORIA": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        }
+      ]
+    },
+    {
+      "id": "Christan",
+      "virtual": false,
+      "materias": {
+        "FUNDAMENTOS DE REDES": 5,
+        "COMUNICACION Y HABILIDADES DIGITALES": 4,
+        "TOPICOS DE CALIDAD PARA EL DISENO DE SOFTWARE": 3,
+        "FUNDAMENTOS DE PROGRAMACION": 1,
+        "FUNDAMENTOS MATEMATICOS": 2
+      },
+      "disponibilidad": []
+    },
+    {
+      "id": "Alberto",
+      "virtual": false,
+      "materias": {
+        "APLICACIONES WEB": 1,
+        "ESTRUCTURA DE DATOS": 2,
+        "BASES DE DATOS": 3,
+        "BASES DE DATOS EN LA NUBE": 4
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        }
+      ]
+    },
+    {
+      "id": "Gloria",
+      "virtual": false,
+      "materias": {
+        "FUNDAMENTOS MATEMATICOS": 5,
+        "CALCULO INTEGRAL": 3,
+        "CALCULO DE VARIAS VARIABLES": 2
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        }
+      ]
+    },
+    {
+      "id": "Lidia",
+      "virtual": false,
+      "materias": {
+        "FUNDAMENTOS DE PROGRAMACION": 1,
+        "COMUNICACION Y HABILIDADES DIGITALES": 2,
+        "TOPICOS DE CALIDAD PARA EL DISENO DE SOFTWARE": 4,
+        "ETICA Y LEGISLACION EN TECNOLOGIAS DE LA INFORMACION": 5,
+        "TUTORIA": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "LU",
+          "bloque": 11
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 11
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 11
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 11
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 11
+        }
+      ]
+    },
+    {
+      "id": "Hugo",
+      "virtual": false,
+      "materias": {
+        "APLICACIONES WEB": 1,
+        "DESARROLLO DE APLICACIONES MOVILES": 2,
+        "BASES DE DATOS": 4
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "LU",
+          "bloque": 10
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 10
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 10
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 10
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 10
+        }
+      ]
+    },
+    {
+      "id": "Emanuel",
+      "virtual": false,
+      "materias": {
+        "FUNDAMENTOS MATEMATICOS": 1,
+        "FISICA": 2,
+        "CALCULO INTEGRAL": 4,
+        "CALCULO DE VARIAS VARIABLES": 5
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "LU",
+          "bloque": 10
+        },
+        {
+          "dia": "LU",
+          "bloque": 11
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 10
+        },
+        {
+          "dia": "MA",
+          "bloque": 11
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 10
+        },
+        {
+          "dia": "MI",
+          "bloque": 11
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 10
+        },
+        {
+          "dia": "JU",
+          "bloque": 11
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 10
+        },
+        {
+          "dia": "VI",
+          "bloque": 11
+        }
+      ]
+    },
+    {
+      "id": "Alejandro",
+      "virtual": false,
+      "materias": {
+        "DESARROLLO HUMANO Y VALORES": 1,
+        "DESARROLLO DELPENSAMIENTO Y TOMA DE DECISIONES": 3,
+        "ETICA PROFESIONAL": 4,
+        "FISICA": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        }
+      ]
+    },
+    {
+      "id": "Jameth",
+      "virtual": false,
+      "materias": {
+        "DESARROLLO HUMANO Y VALORES": 1,
+        "DESARROLLO DELPENSAMIENTO Y TOMA DE DECISIONES": 3,
+        "ETICA PROFESIONAL": 4
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        }
+      ]
+    },
+    {
+      "id": "GERARDO",
+      "virtual": false,
+      "materias": {},
+      "disponibilidad": []
+    },
+    {
+      "id": "IRIS",
+      "virtual": false,
+      "materias": {
+        "DESARROLLO HUMANO Y VALORES": 1,
+        "DESARROLLO DELPENSAMIENTO Y TOMA DE DECISIONES": 3,
+        "ETICA PROFESIONAL": 4
+      },
+      "disponibilidad": []
+    },
+    {
+      "id": "Shey",
+      "virtual": false,
+      "materias": {
+        "COMUNICACION Y HABILIDADES DIGITALES": 1
+      },
+      "disponibilidad": []
+    },
+    {
+      "id": "Ramiro",
+      "virtual": false,
+      "materias": {
+        "FUNDAMENTOS MATEMATICOS": 1
+      },
+      "disponibilidad": []
+    },
+    {
+      "id": "Federico",
+      "virtual": false,
+      "materias": {
+        "FISICA": 1
+      },
+      "disponibilidad": []
+    },
+    {
+      "id": "Por asignar · Algoritmos Y Programación (ITIID Inmersión)",
+      "virtual": true,
+      "materias": {
+        "ALGORITMOS Y PROGRAMACION": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "LU",
+          "bloque": 10
+        },
+        {
+          "dia": "LU",
+          "bloque": 11
+        },
+        {
+          "dia": "LU",
+          "bloque": 12
+        },
+        {
+          "dia": "LU",
+          "bloque": 13
+        },
+        {
+          "dia": "LU",
+          "bloque": 14
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 10
+        },
+        {
+          "dia": "MA",
+          "bloque": 11
+        },
+        {
+          "dia": "MA",
+          "bloque": 12
+        },
+        {
+          "dia": "MA",
+          "bloque": 13
+        },
+        {
+          "dia": "MA",
+          "bloque": 14
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 10
+        },
+        {
+          "dia": "MI",
+          "bloque": 11
+        },
+        {
+          "dia": "MI",
+          "bloque": 12
+        },
+        {
+          "dia": "MI",
+          "bloque": 13
+        },
+        {
+          "dia": "MI",
+          "bloque": 14
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 10
+        },
+        {
+          "dia": "JU",
+          "bloque": 11
+        },
+        {
+          "dia": "JU",
+          "bloque": 12
+        },
+        {
+          "dia": "JU",
+          "bloque": 13
+        },
+        {
+          "dia": "JU",
+          "bloque": 14
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 10
+        },
+        {
+          "dia": "VI",
+          "bloque": 11
+        },
+        {
+          "dia": "VI",
+          "bloque": 12
+        },
+        {
+          "dia": "VI",
+          "bloque": 13
+        },
+        {
+          "dia": "VI",
+          "bloque": 14
+        }
+      ]
+    },
+    {
+      "id": "Por asignar · Habilidades Para Aprender (ITIID Inmersión)",
+      "virtual": true,
+      "materias": {
+        "HABILIDADES PARA APRENDER": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "LU",
+          "bloque": 10
+        },
+        {
+          "dia": "LU",
+          "bloque": 11
+        },
+        {
+          "dia": "LU",
+          "bloque": 12
+        },
+        {
+          "dia": "LU",
+          "bloque": 13
+        },
+        {
+          "dia": "LU",
+          "bloque": 14
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 10
+        },
+        {
+          "dia": "MA",
+          "bloque": 11
+        },
+        {
+          "dia": "MA",
+          "bloque": 12
+        },
+        {
+          "dia": "MA",
+          "bloque": 13
+        },
+        {
+          "dia": "MA",
+          "bloque": 14
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 10
+        },
+        {
+          "dia": "MI",
+          "bloque": 11
+        },
+        {
+          "dia": "MI",
+          "bloque": 12
+        },
+        {
+          "dia": "MI",
+          "bloque": 13
+        },
+        {
+          "dia": "MI",
+          "bloque": 14
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 10
+        },
+        {
+          "dia": "JU",
+          "bloque": 11
+        },
+        {
+          "dia": "JU",
+          "bloque": 12
+        },
+        {
+          "dia": "JU",
+          "bloque": 13
+        },
+        {
+          "dia": "JU",
+          "bloque": 14
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 10
+        },
+        {
+          "dia": "VI",
+          "bloque": 11
+        },
+        {
+          "dia": "VI",
+          "bloque": 12
+        },
+        {
+          "dia": "VI",
+          "bloque": 13
+        },
+        {
+          "dia": "VI",
+          "bloque": 14
+        }
+      ]
+    },
+    {
+      "id": "Por asignar · Trigonometría Y Geometría Analítica (ITIID Inmersión)",
+      "virtual": true,
+      "materias": {
+        "TRIGONOMETRIA Y GEOMETRIA ANALITICA": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "LU",
+          "bloque": 10
+        },
+        {
+          "dia": "LU",
+          "bloque": 11
+        },
+        {
+          "dia": "LU",
+          "bloque": 12
+        },
+        {
+          "dia": "LU",
+          "bloque": 13
+        },
+        {
+          "dia": "LU",
+          "bloque": 14
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 10
+        },
+        {
+          "dia": "MA",
+          "bloque": 11
+        },
+        {
+          "dia": "MA",
+          "bloque": 12
+        },
+        {
+          "dia": "MA",
+          "bloque": 13
+        },
+        {
+          "dia": "MA",
+          "bloque": 14
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 10
+        },
+        {
+          "dia": "MI",
+          "bloque": 11
+        },
+        {
+          "dia": "MI",
+          "bloque": 12
+        },
+        {
+          "dia": "MI",
+          "bloque": 13
+        },
+        {
+          "dia": "MI",
+          "bloque": 14
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 10
+        },
+        {
+          "dia": "JU",
+          "bloque": 11
+        },
+        {
+          "dia": "JU",
+          "bloque": 12
+        },
+        {
+          "dia": "JU",
+          "bloque": 13
+        },
+        {
+          "dia": "JU",
+          "bloque": 14
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 10
+        },
+        {
+          "dia": "VI",
+          "bloque": 11
+        },
+        {
+          "dia": "VI",
+          "bloque": 12
+        },
+        {
+          "dia": "VI",
+          "bloque": 13
+        },
+        {
+          "dia": "VI",
+          "bloque": 14
+        }
+      ]
+    },
+    {
+      "id": "Por asignar · Aritmética Y Álgebra (ITIID Inmersión)",
+      "virtual": true,
+      "materias": {
+        "ARITMETICA Y ALGEBRA": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "LU",
+          "bloque": 10
+        },
+        {
+          "dia": "LU",
+          "bloque": 11
+        },
+        {
+          "dia": "LU",
+          "bloque": 12
+        },
+        {
+          "dia": "LU",
+          "bloque": 13
+        },
+        {
+          "dia": "LU",
+          "bloque": 14
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 10
+        },
+        {
+          "dia": "MA",
+          "bloque": 11
+        },
+        {
+          "dia": "MA",
+          "bloque": 12
+        },
+        {
+          "dia": "MA",
+          "bloque": 13
+        },
+        {
+          "dia": "MA",
+          "bloque": 14
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 10
+        },
+        {
+          "dia": "MI",
+          "bloque": 11
+        },
+        {
+          "dia": "MI",
+          "bloque": 12
+        },
+        {
+          "dia": "MI",
+          "bloque": 13
+        },
+        {
+          "dia": "MI",
+          "bloque": 14
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 10
+        },
+        {
+          "dia": "JU",
+          "bloque": 11
+        },
+        {
+          "dia": "JU",
+          "bloque": 12
+        },
+        {
+          "dia": "JU",
+          "bloque": 13
+        },
+        {
+          "dia": "JU",
+          "bloque": 14
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 10
+        },
+        {
+          "dia": "VI",
+          "bloque": 11
+        },
+        {
+          "dia": "VI",
+          "bloque": 12
+        },
+        {
+          "dia": "VI",
+          "bloque": 13
+        },
+        {
+          "dia": "VI",
+          "bloque": 14
+        }
+      ]
+    },
+    {
+      "id": "Por asignar · Habilidades Gerenciales (ITIID 7-1)",
+      "virtual": true,
+      "materias": {
+        "HABILIDADES GERENCIALES": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "LU",
+          "bloque": 10
+        },
+        {
+          "dia": "LU",
+          "bloque": 11
+        },
+        {
+          "dia": "LU",
+          "bloque": 12
+        },
+        {
+          "dia": "LU",
+          "bloque": 13
+        },
+        {
+          "dia": "LU",
+          "bloque": 14
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 10
+        },
+        {
+          "dia": "MA",
+          "bloque": 11
+        },
+        {
+          "dia": "MA",
+          "bloque": 12
+        },
+        {
+          "dia": "MA",
+          "bloque": 13
+        },
+        {
+          "dia": "MA",
+          "bloque": 14
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 10
+        },
+        {
+          "dia": "MI",
+          "bloque": 11
+        },
+        {
+          "dia": "MI",
+          "bloque": 12
+        },
+        {
+          "dia": "MI",
+          "bloque": 13
+        },
+        {
+          "dia": "MI",
+          "bloque": 14
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 10
+        },
+        {
+          "dia": "JU",
+          "bloque": 11
+        },
+        {
+          "dia": "JU",
+          "bloque": 12
+        },
+        {
+          "dia": "JU",
+          "bloque": 13
+        },
+        {
+          "dia": "JU",
+          "bloque": 14
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 10
+        },
+        {
+          "dia": "VI",
+          "bloque": 11
+        },
+        {
+          "dia": "VI",
+          "bloque": 12
+        },
+        {
+          "dia": "VI",
+          "bloque": 13
+        },
+        {
+          "dia": "VI",
+          "bloque": 14
+        }
+      ]
+    },
+    {
+      "id": "Por asignar · Habilidades Gerenciales (ITIID 7-2)",
+      "virtual": true,
+      "materias": {
+        "HABILIDADES GERENCIALES": 3
+      },
+      "disponibilidad": [
+        {
+          "dia": "LU",
+          "bloque": 1
+        },
+        {
+          "dia": "LU",
+          "bloque": 2
+        },
+        {
+          "dia": "LU",
+          "bloque": 3
+        },
+        {
+          "dia": "LU",
+          "bloque": 4
+        },
+        {
+          "dia": "LU",
+          "bloque": 5
+        },
+        {
+          "dia": "LU",
+          "bloque": 6
+        },
+        {
+          "dia": "LU",
+          "bloque": 7
+        },
+        {
+          "dia": "LU",
+          "bloque": 8
+        },
+        {
+          "dia": "LU",
+          "bloque": 9
+        },
+        {
+          "dia": "LU",
+          "bloque": 10
+        },
+        {
+          "dia": "LU",
+          "bloque": 11
+        },
+        {
+          "dia": "LU",
+          "bloque": 12
+        },
+        {
+          "dia": "LU",
+          "bloque": 13
+        },
+        {
+          "dia": "LU",
+          "bloque": 14
+        },
+        {
+          "dia": "MA",
+          "bloque": 1
+        },
+        {
+          "dia": "MA",
+          "bloque": 2
+        },
+        {
+          "dia": "MA",
+          "bloque": 3
+        },
+        {
+          "dia": "MA",
+          "bloque": 4
+        },
+        {
+          "dia": "MA",
+          "bloque": 5
+        },
+        {
+          "dia": "MA",
+          "bloque": 6
+        },
+        {
+          "dia": "MA",
+          "bloque": 7
+        },
+        {
+          "dia": "MA",
+          "bloque": 8
+        },
+        {
+          "dia": "MA",
+          "bloque": 9
+        },
+        {
+          "dia": "MA",
+          "bloque": 10
+        },
+        {
+          "dia": "MA",
+          "bloque": 11
+        },
+        {
+          "dia": "MA",
+          "bloque": 12
+        },
+        {
+          "dia": "MA",
+          "bloque": 13
+        },
+        {
+          "dia": "MA",
+          "bloque": 14
+        },
+        {
+          "dia": "MI",
+          "bloque": 1
+        },
+        {
+          "dia": "MI",
+          "bloque": 2
+        },
+        {
+          "dia": "MI",
+          "bloque": 3
+        },
+        {
+          "dia": "MI",
+          "bloque": 4
+        },
+        {
+          "dia": "MI",
+          "bloque": 5
+        },
+        {
+          "dia": "MI",
+          "bloque": 6
+        },
+        {
+          "dia": "MI",
+          "bloque": 7
+        },
+        {
+          "dia": "MI",
+          "bloque": 8
+        },
+        {
+          "dia": "MI",
+          "bloque": 9
+        },
+        {
+          "dia": "MI",
+          "bloque": 10
+        },
+        {
+          "dia": "MI",
+          "bloque": 11
+        },
+        {
+          "dia": "MI",
+          "bloque": 12
+        },
+        {
+          "dia": "MI",
+          "bloque": 13
+        },
+        {
+          "dia": "MI",
+          "bloque": 14
+        },
+        {
+          "dia": "JU",
+          "bloque": 1
+        },
+        {
+          "dia": "JU",
+          "bloque": 2
+        },
+        {
+          "dia": "JU",
+          "bloque": 3
+        },
+        {
+          "dia": "JU",
+          "bloque": 4
+        },
+        {
+          "dia": "JU",
+          "bloque": 5
+        },
+        {
+          "dia": "JU",
+          "bloque": 6
+        },
+        {
+          "dia": "JU",
+          "bloque": 7
+        },
+        {
+          "dia": "JU",
+          "bloque": 8
+        },
+        {
+          "dia": "JU",
+          "bloque": 9
+        },
+        {
+          "dia": "JU",
+          "bloque": 10
+        },
+        {
+          "dia": "JU",
+          "bloque": 11
+        },
+        {
+          "dia": "JU",
+          "bloque": 12
+        },
+        {
+          "dia": "JU",
+          "bloque": 13
+        },
+        {
+          "dia": "JU",
+          "bloque": 14
+        },
+        {
+          "dia": "VI",
+          "bloque": 1
+        },
+        {
+          "dia": "VI",
+          "bloque": 2
+        },
+        {
+          "dia": "VI",
+          "bloque": 3
+        },
+        {
+          "dia": "VI",
+          "bloque": 4
+        },
+        {
+          "dia": "VI",
+          "bloque": 5
+        },
+        {
+          "dia": "VI",
+          "bloque": 6
+        },
+        {
+          "dia": "VI",
+          "bloque": 7
+        },
+        {
+          "dia": "VI",
+          "bloque": 8
+        },
+        {
+          "dia": "VI",
+          "bloque": 9
+        },
+        {
+          "dia": "VI",
+          "bloque": 10
+        },
+        {
+          "dia": "VI",
+          "bloque": 11
+        },
+        {
+          "dia": "VI",
+          "bloque": 12
+        },
+        {
+          "dia": "VI",
+          "bloque": 13
+        },
+        {
+          "dia": "VI",
+          "bloque": 14
+        }
+      ]
+    }
+  ],
+  "grupos": [
+    {
+      "id": "INMERSION",
+      "nombre": "ITIID Inmersión",
+      "alumnos": null,
+      "turno": "vespertino",
+      "nota": ""
+    },
+    {
+      "id": "1-1",
+      "nombre": "ITIID 1-1",
+      "alumnos": null,
+      "turno": "matutino",
+      "nota": "Sin Inglés"
+    },
+    {
+      "id": "1-2",
+      "nombre": "ITIID 1-2",
+      "alumnos": null,
+      "turno": "matutino",
+      "nota": ""
+    },
+    {
+      "id": "1-3",
+      "nombre": "ITIID 1-3",
+      "alumnos": null,
+      "turno": "matutino",
+      "nota": ""
+    },
+    {
+      "id": "3-1",
+      "nombre": "ITIID 3-1",
+      "alumnos": null,
+      "turno": "vespertino",
+      "nota": ""
+    },
+    {
+      "id": "4-1",
+      "nombre": "ITIID 4-1",
+      "alumnos": 32,
+      "turno": "matutino",
+      "nota": "Sin Ingles"
+    },
+    {
+      "id": "4-2",
+      "nombre": "ITIID 4-2",
+      "alumnos": 32,
+      "turno": "matutino",
+      "nota": ""
+    },
+    {
+      "id": "4-3",
+      "nombre": "ITIID 4-3",
+      "alumnos": 34,
+      "turno": "matutino",
+      "nota": ""
+    },
+    {
+      "id": "7-1",
+      "nombre": "ITIID 7-1",
+      "alumnos": 32,
+      "turno": "matutino",
+      "nota": ""
+    },
+    {
+      "id": "7-2",
+      "nombre": "ITIID 7-2",
+      "alumnos": 32,
+      "turno": "matutino",
+      "nota": ""
+    }
+  ],
+  "cursos": [
+    {
+      "id": "INMERSION|ALGORITMOS Y PROGRAMACION",
+      "grupo": "INMERSION",
+      "materia": "ALGORITMOS Y PROGRAMACIÓN",
+      "materia_clave": "ALGORITMOS Y PROGRAMACION",
+      "horas": 5,
+      "docentes": {
+        "Por asignar · Algoritmos Y Programación (ITIID Inmersión)": 3
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "INMERSION|HABILIDADES PARA APRENDER",
+      "grupo": "INMERSION",
+      "materia": "HABILIDADES PARA APRENDER",
+      "materia_clave": "HABILIDADES PARA APRENDER",
+      "horas": 5,
+      "docentes": {
+        "Por asignar · Habilidades Para Aprender (ITIID Inmersión)": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "INMERSION|TRIGONOMETRIA Y GEOMETRIA ANALITICA",
+      "grupo": "INMERSION",
+      "materia": "TRIGONOMETRÍA Y GEOMETRÍA ANALÍTICA",
+      "materia_clave": "TRIGONOMETRIA Y GEOMETRIA ANALITICA",
+      "horas": 5,
+      "docentes": {
+        "Por asignar · Trigonometría Y Geometría Analítica (ITIID Inmersión)": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "INMERSION|ARITMETICA Y ALGEBRA",
+      "grupo": "INMERSION",
+      "materia": "ARITMÉTICA Y ÁLGEBRA",
+      "materia_clave": "ARITMETICA Y ALGEBRA",
+      "horas": 5,
+      "docentes": {
+        "Por asignar · Aritmética Y Álgebra (ITIID Inmersión)": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "INMERSION|TUTORIA",
+      "grupo": "INMERSION",
+      "materia": "TUTORIA",
+      "materia_clave": "TUTORIA",
+      "horas": 1,
+      "docentes": {
+        "Avilés": 3,
+        "Said": 3,
+        "Marco": 3,
+        "Jorge": 3,
+        "Hiram": 3,
+        "Fide": 3,
+        "Humberto": 3,
+        "Israel": 3,
+        "Ernesto": 3,
+        "Diego": 3,
+        "Lidia": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-1|DESARROLLO HUMANO Y VALORES",
+      "grupo": "1-1",
+      "materia": "DESARROLLO HUMANO Y VALORES",
+      "materia_clave": "DESARROLLO HUMANO Y VALORES",
+      "horas": 4,
+      "docentes": {
+        "Alejandro": 1,
+        "Jameth": 1
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-1|FUNDAMENTOS MATEMATICOS",
+      "grupo": "1-1",
+      "materia": "FUNDAMENTOS MATEMÁTICOS",
+      "materia_clave": "FUNDAMENTOS MATEMATICOS",
+      "horas": 7,
+      "docentes": {
+        "Mascorro": 4,
+        "Ernesto": 5,
+        "Gloria": 5,
+        "Emanuel": 1
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-1|FUNDAMENTOS DE REDES",
+      "grupo": "1-1",
+      "materia": "FUNDAMENTOS DE REDES",
+      "materia_clave": "FUNDAMENTOS DE REDES",
+      "horas": 4,
+      "docentes": {
+        "Hiram": 1,
+        "Israel": 3
+      },
+      "tipo_aula": "lab_redes",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-1|FISICA",
+      "grupo": "1-1",
+      "materia": "FÍSICA",
+      "materia_clave": "FISICA",
+      "horas": 6,
+      "docentes": {
+        "Mascorro": 1,
+        "Emanuel": 2,
+        "Alejandro": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-1|FUNDAMENTOS DE PROGRAMACION",
+      "grupo": "1-1",
+      "materia": "FUNDAMENTOS DE PROGRAMACIÓN",
+      "materia_clave": "FUNDAMENTOS DE PROGRAMACION",
+      "horas": 4,
+      "docentes": {
+        "Jorge": 2,
+        "Mascorro": 5,
+        "Ernesto": 4,
+        "Diego": 2,
+        "Lidia": 1
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-1|COMUNICACION Y HABILIDADES DIGITALES",
+      "grupo": "1-1",
+      "materia": "COMUNICACIÓN Y HABILIDADES DIGITALES",
+      "materia_clave": "COMUNICACION Y HABILIDADES DIGITALES",
+      "horas": 5,
+      "docentes": {
+        "Avilés": 5,
+        "Ernesto": 1,
+        "Lidia": 2
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-1|TUTORIA",
+      "grupo": "1-1",
+      "materia": "TUTORIA",
+      "materia_clave": "TUTORIA",
+      "horas": 1,
+      "docentes": {
+        "Avilés": 3,
+        "Said": 3,
+        "Marco": 3,
+        "Jorge": 3,
+        "Hiram": 3,
+        "Fide": 3,
+        "Humberto": 3,
+        "Israel": 3,
+        "Ernesto": 3,
+        "Diego": 3,
+        "Lidia": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-2|DESARROLLO HUMANO Y VALORES",
+      "grupo": "1-2",
+      "materia": "DESARROLLO HUMANO Y VALORES",
+      "materia_clave": "DESARROLLO HUMANO Y VALORES",
+      "horas": 4,
+      "docentes": {
+        "Alejandro": 1,
+        "Jameth": 1
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-2|FUNDAMENTOS MATEMATICOS",
+      "grupo": "1-2",
+      "materia": "FUNDAMENTOS MATEMÁTICOS",
+      "materia_clave": "FUNDAMENTOS MATEMATICOS",
+      "horas": 7,
+      "docentes": {
+        "Mascorro": 4,
+        "Ernesto": 5,
+        "Gloria": 5,
+        "Emanuel": 1
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-2|FUNDAMENTOS DE REDES",
+      "grupo": "1-2",
+      "materia": "FUNDAMENTOS DE REDES",
+      "materia_clave": "FUNDAMENTOS DE REDES",
+      "horas": 4,
+      "docentes": {
+        "Hiram": 1,
+        "Israel": 3
+      },
+      "tipo_aula": "lab_redes",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-2|FISICA",
+      "grupo": "1-2",
+      "materia": "FÍSICA",
+      "materia_clave": "FISICA",
+      "horas": 6,
+      "docentes": {
+        "Mascorro": 1,
+        "Emanuel": 2,
+        "Alejandro": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-2|FUNDAMENTOS DE PROGRAMACION",
+      "grupo": "1-2",
+      "materia": "FUNDAMENTOS DE PROGRAMACIÓN",
+      "materia_clave": "FUNDAMENTOS DE PROGRAMACION",
+      "horas": 4,
+      "docentes": {
+        "Jorge": 2,
+        "Mascorro": 5,
+        "Ernesto": 4,
+        "Diego": 2,
+        "Lidia": 1
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-2|COMUNICACION Y HABILIDADES DIGITALES",
+      "grupo": "1-2",
+      "materia": "COMUNICACIÓN Y HABILIDADES DIGITALES",
+      "materia_clave": "COMUNICACION Y HABILIDADES DIGITALES",
+      "horas": 5,
+      "docentes": {
+        "Avilés": 5,
+        "Ernesto": 1,
+        "Lidia": 2
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-2|TUTORIA",
+      "grupo": "1-2",
+      "materia": "TUTORIA",
+      "materia_clave": "TUTORIA",
+      "horas": 1,
+      "docentes": {
+        "Avilés": 3,
+        "Said": 3,
+        "Marco": 3,
+        "Jorge": 3,
+        "Hiram": 3,
+        "Fide": 3,
+        "Humberto": 3,
+        "Israel": 3,
+        "Ernesto": 3,
+        "Diego": 3,
+        "Lidia": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-3|DESARROLLO HUMANO Y VALORES",
+      "grupo": "1-3",
+      "materia": "DESARROLLO HUMANO Y VALORES",
+      "materia_clave": "DESARROLLO HUMANO Y VALORES",
+      "horas": 4,
+      "docentes": {
+        "Alejandro": 1,
+        "Jameth": 1
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-3|FUNDAMENTOS MATEMATICOS",
+      "grupo": "1-3",
+      "materia": "FUNDAMENTOS MATEMÁTICOS",
+      "materia_clave": "FUNDAMENTOS MATEMATICOS",
+      "horas": 7,
+      "docentes": {
+        "Mascorro": 4,
+        "Ernesto": 5,
+        "Gloria": 5,
+        "Emanuel": 1
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-3|FUNDAMENTOS DE REDES",
+      "grupo": "1-3",
+      "materia": "FUNDAMENTOS DE REDES",
+      "materia_clave": "FUNDAMENTOS DE REDES",
+      "horas": 4,
+      "docentes": {
+        "Hiram": 1,
+        "Israel": 3
+      },
+      "tipo_aula": "lab_redes",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-3|FISICA",
+      "grupo": "1-3",
+      "materia": "FÍSICA",
+      "materia_clave": "FISICA",
+      "horas": 6,
+      "docentes": {
+        "Mascorro": 1,
+        "Emanuel": 2,
+        "Alejandro": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-3|FUNDAMENTOS DE PROGRAMACION",
+      "grupo": "1-3",
+      "materia": "FUNDAMENTOS DE PROGRAMACIÓN",
+      "materia_clave": "FUNDAMENTOS DE PROGRAMACION",
+      "horas": 4,
+      "docentes": {
+        "Jorge": 2,
+        "Mascorro": 5,
+        "Ernesto": 4,
+        "Diego": 2,
+        "Lidia": 1
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-3|COMUNICACION Y HABILIDADES DIGITALES",
+      "grupo": "1-3",
+      "materia": "COMUNICACIÓN Y HABILIDADES DIGITALES",
+      "materia_clave": "COMUNICACION Y HABILIDADES DIGITALES",
+      "horas": 5,
+      "docentes": {
+        "Avilés": 5,
+        "Ernesto": 1,
+        "Lidia": 2
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "1-3|TUTORIA",
+      "grupo": "1-3",
+      "materia": "TUTORIA",
+      "materia_clave": "TUTORIA",
+      "horas": 1,
+      "docentes": {
+        "Avilés": 3,
+        "Said": 3,
+        "Marco": 3,
+        "Jorge": 3,
+        "Hiram": 3,
+        "Fide": 3,
+        "Humberto": 3,
+        "Israel": 3,
+        "Ernesto": 3,
+        "Diego": 3,
+        "Lidia": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "3-1|DESARROLLO DELPENSAMIENTO Y TOMA DE DECISIONES",
+      "grupo": "3-1",
+      "materia": "DESARROLLO DELPENSAMIENTO Y TOMA DE DECISIONES",
+      "materia_clave": "DESARROLLO DELPENSAMIENTO Y TOMA DE DECISIONES",
+      "horas": 4,
+      "docentes": {
+        "Alejandro": 3,
+        "Jameth": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "3-1|CALCULO INTEGRAL",
+      "grupo": "3-1",
+      "materia": "CÁLCULO INTEGRAL",
+      "materia_clave": "CALCULO INTEGRAL",
+      "horas": 4,
+      "docentes": {
+        "Gloria": 3,
+        "Emanuel": 4
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "3-1|TOPICOS DE CALIDAD PARA EL DISENO DE SOFTWARE",
+      "grupo": "3-1",
+      "materia": "TÓPICOS DE CALIDAD PARA EL DISEÑO DE SOFTWARE",
+      "materia_clave": "TOPICOS DE CALIDAD PARA EL DISENO DE SOFTWARE",
+      "horas": 6,
+      "docentes": {
+        "Fide": 2,
+        "Diego": 5,
+        "Lidia": 4
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "3-1|BASES DE DATOS",
+      "grupo": "3-1",
+      "materia": "BASES DE DATOS",
+      "materia_clave": "BASES DE DATOS",
+      "horas": 5,
+      "docentes": {
+        "Humberto": 2,
+        "Roberto": 4,
+        "Alberto": 3,
+        "Hugo": 4
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "3-1|PROGRAMACION ORIENTADA A OBJETOS",
+      "grupo": "3-1",
+      "materia": "PROGRAMACIÓN ORIENTADA A OBJETOS",
+      "materia_clave": "PROGRAMACION ORIENTADA A OBJETOS",
+      "horas": 7,
+      "docentes": {
+        "Said": 3,
+        "Diego": 1
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "3-1|PROYECTO INTEGRADOR I",
+      "grupo": "3-1",
+      "materia": "PROYECTO INTEGRADOR I",
+      "materia_clave": "PROYECTO INTEGRADOR I",
+      "horas": 4,
+      "docentes": {
+        "Avilés": 4,
+        "Marco": 3,
+        "Jorge": 4,
+        "Hiram": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "3-1|TUTORIA",
+      "grupo": "3-1",
+      "materia": "TUTORIA",
+      "materia_clave": "TUTORIA",
+      "horas": 1,
+      "docentes": {
+        "Avilés": 3,
+        "Said": 3,
+        "Marco": 3,
+        "Jorge": 3,
+        "Hiram": 3,
+        "Fide": 3,
+        "Humberto": 3,
+        "Israel": 3,
+        "Ernesto": 3,
+        "Diego": 3,
+        "Lidia": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-1|ETICA PROFESIONAL",
+      "grupo": "4-1",
+      "materia": "ÉTICA PROFESIONAL",
+      "materia_clave": "ETICA PROFESIONAL",
+      "horas": 4,
+      "docentes": {
+        "Alejandro": 4,
+        "Jameth": 4
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-1|CALCULO DE VARIAS VARIABLES",
+      "grupo": "4-1",
+      "materia": "CÁLCULO DE VARIAS VARIABLES",
+      "materia_clave": "CALCULO DE VARIAS VARIABLES",
+      "horas": 5,
+      "docentes": {
+        "Gloria": 2,
+        "Emanuel": 5
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-1|APLICACIONES WEB",
+      "grupo": "4-1",
+      "materia": "APLICACIONES WEB",
+      "materia_clave": "APLICACIONES WEB",
+      "horas": 5,
+      "docentes": {
+        "Humberto": 1,
+        "Roberto": 1,
+        "Alberto": 1,
+        "Hugo": 1
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-1|ESTRUCTURA DE DATOS",
+      "grupo": "4-1",
+      "materia": "ESTRUCTURA DE DATOS",
+      "materia_clave": "ESTRUCTURA DE DATOS",
+      "horas": 5,
+      "docentes": {
+        "Said": 4,
+        "Diego": 2,
+        "Alberto": 2
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-1|DESARROLLO DE APLICACIONES MOVILES",
+      "grupo": "4-1",
+      "materia": "DESARROLLO DE APLICACIONES MÓVILES",
+      "materia_clave": "DESARROLLO DE APLICACIONES MOVILES",
+      "horas": 6,
+      "docentes": {
+        "Marco": 1,
+        "Hugo": 2
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-1|ANALISIS Y DISENO DE SOFTWARE",
+      "grupo": "4-1",
+      "materia": "ANÁLISIS Y DISEÑO DE SOFTWARE",
+      "materia_clave": "ANALISIS Y DISENO DE SOFTWARE",
+      "horas": 5,
+      "docentes": {
+        "Roberto": 2,
+        "Ernesto": 3,
+        "Diego": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-1|TUTORIA",
+      "grupo": "4-1",
+      "materia": "TUTORIA",
+      "materia_clave": "TUTORIA",
+      "horas": 1,
+      "docentes": {
+        "Avilés": 3,
+        "Said": 3,
+        "Marco": 3,
+        "Jorge": 3,
+        "Hiram": 3,
+        "Fide": 3,
+        "Humberto": 3,
+        "Israel": 3,
+        "Ernesto": 3,
+        "Diego": 3,
+        "Lidia": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-2|ETICA PROFESIONAL",
+      "grupo": "4-2",
+      "materia": "ÉTICA PROFESIONAL",
+      "materia_clave": "ETICA PROFESIONAL",
+      "horas": 4,
+      "docentes": {
+        "Alejandro": 4,
+        "Jameth": 4
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-2|CALCULO DE VARIAS VARIABLES",
+      "grupo": "4-2",
+      "materia": "CÁLCULO DE VARIAS VARIABLES",
+      "materia_clave": "CALCULO DE VARIAS VARIABLES",
+      "horas": 5,
+      "docentes": {
+        "Gloria": 2,
+        "Emanuel": 5
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-2|APLICACIONES WEB",
+      "grupo": "4-2",
+      "materia": "APLICACIONES WEB",
+      "materia_clave": "APLICACIONES WEB",
+      "horas": 5,
+      "docentes": {
+        "Humberto": 1,
+        "Roberto": 1,
+        "Alberto": 1,
+        "Hugo": 1
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-2|ESTRUCTURA DE DATOS",
+      "grupo": "4-2",
+      "materia": "ESTRUCTURA DE DATOS",
+      "materia_clave": "ESTRUCTURA DE DATOS",
+      "horas": 5,
+      "docentes": {
+        "Said": 4,
+        "Diego": 2,
+        "Alberto": 2
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-2|DESARROLLO DE APLICACIONES MOVILES",
+      "grupo": "4-2",
+      "materia": "DESARROLLO DE APLICACIONES MÓVILES",
+      "materia_clave": "DESARROLLO DE APLICACIONES MOVILES",
+      "horas": 6,
+      "docentes": {
+        "Marco": 1,
+        "Hugo": 2
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-2|ANALISIS Y DISENO DE SOFTWARE",
+      "grupo": "4-2",
+      "materia": "ANÁLISIS Y DISEÑO DE SOFTWARE",
+      "materia_clave": "ANALISIS Y DISENO DE SOFTWARE",
+      "horas": 5,
+      "docentes": {
+        "Roberto": 2,
+        "Ernesto": 3,
+        "Diego": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-2|TUTORIA",
+      "grupo": "4-2",
+      "materia": "TUTORIA",
+      "materia_clave": "TUTORIA",
+      "horas": 1,
+      "docentes": {
+        "Avilés": 3,
+        "Said": 3,
+        "Marco": 3,
+        "Jorge": 3,
+        "Hiram": 3,
+        "Fide": 3,
+        "Humberto": 3,
+        "Israel": 3,
+        "Ernesto": 3,
+        "Diego": 3,
+        "Lidia": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-3|ETICA PROFESIONAL",
+      "grupo": "4-3",
+      "materia": "ÉTICA PROFESIONAL",
+      "materia_clave": "ETICA PROFESIONAL",
+      "horas": 4,
+      "docentes": {
+        "Alejandro": 4,
+        "Jameth": 4
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-3|CALCULO DE VARIAS VARIABLES",
+      "grupo": "4-3",
+      "materia": "CÁLCULO DE VARIAS VARIABLES",
+      "materia_clave": "CALCULO DE VARIAS VARIABLES",
+      "horas": 5,
+      "docentes": {
+        "Gloria": 2,
+        "Emanuel": 5
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-3|APLICACIONES WEB",
+      "grupo": "4-3",
+      "materia": "APLICACIONES WEB",
+      "materia_clave": "APLICACIONES WEB",
+      "horas": 5,
+      "docentes": {
+        "Humberto": 1,
+        "Roberto": 1,
+        "Alberto": 1,
+        "Hugo": 1
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-3|ESTRUCTURA DE DATOS",
+      "grupo": "4-3",
+      "materia": "ESTRUCTURA DE DATOS",
+      "materia_clave": "ESTRUCTURA DE DATOS",
+      "horas": 5,
+      "docentes": {
+        "Said": 4,
+        "Diego": 2,
+        "Alberto": 2
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-3|DESARROLLO DE APLICACIONES MOVILES",
+      "grupo": "4-3",
+      "materia": "DESARROLLO DE APLICACIONES MÓVILES",
+      "materia_clave": "DESARROLLO DE APLICACIONES MOVILES",
+      "horas": 6,
+      "docentes": {
+        "Marco": 1,
+        "Hugo": 2
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-3|ANALISIS Y DISENO DE SOFTWARE",
+      "grupo": "4-3",
+      "materia": "ANÁLISIS Y DISEÑO DE SOFTWARE",
+      "materia_clave": "ANALISIS Y DISENO DE SOFTWARE",
+      "horas": 5,
+      "docentes": {
+        "Roberto": 2,
+        "Ernesto": 3,
+        "Diego": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "4-3|TUTORIA",
+      "grupo": "4-3",
+      "materia": "TUTORIA",
+      "materia_clave": "TUTORIA",
+      "horas": 1,
+      "docentes": {
+        "Avilés": 3,
+        "Said": 3,
+        "Marco": 3,
+        "Jorge": 3,
+        "Hiram": 3,
+        "Fide": 3,
+        "Humberto": 3,
+        "Israel": 3,
+        "Ernesto": 3,
+        "Diego": 3,
+        "Lidia": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-1|HABILIDADES GERENCIALES",
+      "grupo": "7-1",
+      "materia": "HABILIDADES GERENCIALES",
+      "materia_clave": "HABILIDADES GERENCIALES",
+      "horas": 4,
+      "docentes": {
+        "Por asignar · Habilidades Gerenciales (ITIID 7-1)": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-1|FORMULACION DE PROYECTOS DE TECNOLOGIA",
+      "grupo": "7-1",
+      "materia": "FORMULACIÓN DE PROYECTOS DE TECNOLOGÍA",
+      "materia_clave": "FORMULACION DE PROYECTOS DE TECNOLOGIA",
+      "horas": 4,
+      "docentes": {
+        "Jorge": 1
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-1|FUNDAMENTOS DE INTELIGENCIA ARTIFICIAL",
+      "grupo": "7-1",
+      "materia": "FUNDAMENTOS DE INTELIGENCIA ARTIFICIAL",
+      "materia_clave": "FUNDAMENTOS DE INTELIGENCIA ARTIFICIAL",
+      "horas": 6,
+      "docentes": {
+        "Avilés": 2,
+        "Said": 5,
+        "Fide": 1
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-1|ETICA Y LEGISLACION EN TECNOLOGIAS DE LA INFORMACION",
+      "grupo": "7-1",
+      "materia": "ÉTICA Y LEGISLACIÓN EN TECNOLOGÍAS DE LA INFORMACIÓN",
+      "materia_clave": "ETICA Y LEGISLACION EN TECNOLOGIAS DE LA INFORMACION",
+      "horas": 4,
+      "docentes": {
+        "Lidia": 5
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-1|BASES DE DATOS EN LA NUBE",
+      "grupo": "7-1",
+      "materia": "BASES DE DATOS EN LA NUBE",
+      "materia_clave": "BASES DE DATOS EN LA NUBE",
+      "horas": 6,
+      "docentes": {
+        "Roberto": 5,
+        "Alberto": 4
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-1|SEGURIDAD INFORMATICA",
+      "grupo": "7-1",
+      "materia": "SEGURIDAD INFORMÁTICA",
+      "materia_clave": "SEGURIDAD INFORMATICA",
+      "horas": 6,
+      "docentes": {
+        "Hiram": 5,
+        "Israel": 1
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-1|TUTORIA",
+      "grupo": "7-1",
+      "materia": "TUTORIA",
+      "materia_clave": "TUTORIA",
+      "horas": 1,
+      "docentes": {
+        "Avilés": 3,
+        "Said": 3,
+        "Marco": 3,
+        "Jorge": 3,
+        "Hiram": 3,
+        "Fide": 3,
+        "Humberto": 3,
+        "Israel": 3,
+        "Ernesto": 3,
+        "Diego": 3,
+        "Lidia": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-2|HABILIDADES GERENCIALES",
+      "grupo": "7-2",
+      "materia": "HABILIDADES GERENCIALES",
+      "materia_clave": "HABILIDADES GERENCIALES",
+      "horas": 4,
+      "docentes": {
+        "Por asignar · Habilidades Gerenciales (ITIID 7-2)": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-2|FORMULACION DE PROYECTOS DE TECNOLOGIA",
+      "grupo": "7-2",
+      "materia": "FORMULACIÓN DE PROYECTOS DE TECNOLOGÍA",
+      "materia_clave": "FORMULACION DE PROYECTOS DE TECNOLOGIA",
+      "horas": 4,
+      "docentes": {
+        "Jorge": 1
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-2|FUNDAMENTOS DE INTELIGENCIA ARTIFICIAL",
+      "grupo": "7-2",
+      "materia": "FUNDAMENTOS DE INTELIGENCIA ARTIFICIAL",
+      "materia_clave": "FUNDAMENTOS DE INTELIGENCIA ARTIFICIAL",
+      "horas": 6,
+      "docentes": {
+        "Avilés": 2,
+        "Said": 5,
+        "Fide": 1
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-2|ETICA Y LEGISLACION EN TECNOLOGIAS DE LA INFORMACION",
+      "grupo": "7-2",
+      "materia": "ÉTICA Y LEGISLACIÓN EN TECNOLOGÍAS DE LA INFORMACIÓN",
+      "materia_clave": "ETICA Y LEGISLACION EN TECNOLOGIAS DE LA INFORMACION",
+      "horas": 4,
+      "docentes": {
+        "Lidia": 5
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-2|BASES DE DATOS EN LA NUBE",
+      "grupo": "7-2",
+      "materia": "BASES DE DATOS EN LA NUBE",
+      "materia_clave": "BASES DE DATOS EN LA NUBE",
+      "horas": 6,
+      "docentes": {
+        "Roberto": 5,
+        "Alberto": 4
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-2|SEGURIDAD INFORMATICA",
+      "grupo": "7-2",
+      "materia": "SEGURIDAD INFORMÁTICA",
+      "materia_clave": "SEGURIDAD INFORMATICA",
+      "horas": 6,
+      "docentes": {
+        "Hiram": 5,
+        "Israel": 1
+      },
+      "tipo_aula": "lab_computo",
+      "modo_aula": "preferido"
+    },
+    {
+      "id": "7-2|TUTORIA",
+      "grupo": "7-2",
+      "materia": "TUTORIA",
+      "materia_clave": "TUTORIA",
+      "horas": 1,
+      "docentes": {
+        "Avilés": 3,
+        "Said": 3,
+        "Marco": 3,
+        "Jorge": 3,
+        "Hiram": 3,
+        "Fide": 3,
+        "Humberto": 3,
+        "Israel": 3,
+        "Ernesto": 3,
+        "Diego": 3,
+        "Lidia": 3
+      },
+      "tipo_aula": "salon_normal",
+      "modo_aula": "preferido"
+    }
+  ],
+  "eventos_fijos": [
+    {
+      "grupo": "1-2",
+      "dia": "LU",
+      "bloque": 2,
+      "etiqueta": "INGLÉS",
+      "docente": "Carlos",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "1-2",
+      "dia": "MA",
+      "bloque": 2,
+      "etiqueta": "INGLÉS",
+      "docente": "Carlos",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "1-2",
+      "dia": "MI",
+      "bloque": 2,
+      "etiqueta": "INGLÉS",
+      "docente": "Carlos",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "1-2",
+      "dia": "JU",
+      "bloque": 2,
+      "etiqueta": "INGLÉS",
+      "docente": "Carlos",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "1-2",
+      "dia": "VI",
+      "bloque": 2,
+      "etiqueta": "INGLÉS",
+      "docente": "Carlos",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "1-3",
+      "dia": "LU",
+      "bloque": 2,
+      "etiqueta": "INGLÉS",
+      "docente": "Miguel",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "1-3",
+      "dia": "MA",
+      "bloque": 2,
+      "etiqueta": "INGLÉS",
+      "docente": "Miguel",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "1-3",
+      "dia": "MI",
+      "bloque": 2,
+      "etiqueta": "INGLÉS",
+      "docente": "Miguel",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "1-3",
+      "dia": "JU",
+      "bloque": 2,
+      "etiqueta": "INGLÉS",
+      "docente": "Miguel",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "1-3",
+      "dia": "VI",
+      "bloque": 2,
+      "etiqueta": "INGLÉS",
+      "docente": "Miguel",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "4-1",
+      "dia": "LU",
+      "bloque": 3,
+      "etiqueta": "INGLÉS",
+      "docente": "Prado",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "4-1",
+      "dia": "MA",
+      "bloque": 3,
+      "etiqueta": "INGLÉS",
+      "docente": "Prado",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "4-1",
+      "dia": "MI",
+      "bloque": 3,
+      "etiqueta": "INGLÉS",
+      "docente": "Prado",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "4-1",
+      "dia": "JU",
+      "bloque": 3,
+      "etiqueta": "INGLÉS",
+      "docente": "Prado",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "4-1",
+      "dia": "VI",
+      "bloque": 3,
+      "etiqueta": "INGLÉS",
+      "docente": "Prado",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "4-2",
+      "dia": "LU",
+      "bloque": 3,
+      "etiqueta": "INGLÉS",
+      "docente": "Miguel",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "4-2",
+      "dia": "MA",
+      "bloque": 3,
+      "etiqueta": "INGLÉS",
+      "docente": "Miguel",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "4-2",
+      "dia": "MI",
+      "bloque": 3,
+      "etiqueta": "INGLÉS",
+      "docente": "Miguel",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "4-2",
+      "dia": "JU",
+      "bloque": 3,
+      "etiqueta": "INGLÉS",
+      "docente": "Miguel",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "4-2",
+      "dia": "VI",
+      "bloque": 3,
+      "etiqueta": "INGLÉS",
+      "docente": "Miguel",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "7-1",
+      "dia": "LU",
+      "bloque": 4,
+      "etiqueta": "INGLÉS",
+      "docente": "Claudia",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "7-1",
+      "dia": "MA",
+      "bloque": 4,
+      "etiqueta": "INGLÉS",
+      "docente": "Claudia",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "7-1",
+      "dia": "MI",
+      "bloque": 4,
+      "etiqueta": "INGLÉS",
+      "docente": "Claudia",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "7-1",
+      "dia": "JU",
+      "bloque": 4,
+      "etiqueta": "INGLÉS",
+      "docente": "Claudia",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "7-1",
+      "dia": "VI",
+      "bloque": 4,
+      "etiqueta": "INGLÉS",
+      "docente": "Claudia",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "7-2",
+      "dia": "LU",
+      "bloque": 4,
+      "etiqueta": "INGLÉS",
+      "docente": "Pablo",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "7-2",
+      "dia": "MA",
+      "bloque": 4,
+      "etiqueta": "INGLÉS",
+      "docente": "Pablo",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "7-2",
+      "dia": "MI",
+      "bloque": 4,
+      "etiqueta": "INGLÉS",
+      "docente": "Pablo",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "7-2",
+      "dia": "JU",
+      "bloque": 4,
+      "etiqueta": "INGLÉS",
+      "docente": "Pablo",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "7-2",
+      "dia": "VI",
+      "bloque": 4,
+      "etiqueta": "INGLÉS",
+      "docente": "Pablo",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "INMERSION",
+      "dia": "LU",
+      "bloque": 7,
+      "etiqueta": "INGLÉS",
+      "docente": "Jonathan",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "INMERSION",
+      "dia": "MA",
+      "bloque": 7,
+      "etiqueta": "INGLÉS",
+      "docente": "Jonathan",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "INMERSION",
+      "dia": "MI",
+      "bloque": 7,
+      "etiqueta": "INGLÉS",
+      "docente": "Jonathan",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "INMERSION",
+      "dia": "JU",
+      "bloque": 7,
+      "etiqueta": "INGLÉS",
+      "docente": "Jonathan",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "INMERSION",
+      "dia": "VI",
+      "bloque": 7,
+      "etiqueta": "INGLÉS",
+      "docente": "Jonathan",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "3-1",
+      "dia": "LU",
+      "bloque": 10,
+      "etiqueta": "INGLÉS",
+      "docente": "Ericka",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "3-1",
+      "dia": "MA",
+      "bloque": 10,
+      "etiqueta": "INGLÉS",
+      "docente": "Ericka",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "3-1",
+      "dia": "MI",
+      "bloque": 10,
+      "etiqueta": "INGLÉS",
+      "docente": "Ericka",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "3-1",
+      "dia": "JU",
+      "bloque": 10,
+      "etiqueta": "INGLÉS",
+      "docente": "Ericka",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    },
+    {
+      "grupo": "3-1",
+      "dia": "VI",
+      "bloque": 10,
+      "etiqueta": "INGLÉS",
+      "docente": "Ericka",
+      "aula": null,
+      "origen": "franjas_ingles.json"
+    }
+  ],
+  "preferencias": [],
+  "parametros": {
+    "max_horas_materia_por_dia": 2,
+    "max_horas_grupo_por_dia": 8,
+    "prioridad_por_defecto": 3,
+    "docentes_sin_disponibilidad": "excluir",
+    "peso_violacion_dura": 100000
+  },
+  "problemas": [
+    {
+      "nivel": "aviso",
+      "tema": "Aulas",
+      "mensaje": "Ninguna aula tiene capacidad registrada; no se verifica cupo aula vs. alumnos."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Matriz",
+      "mensaje": "ITIID Inmersión: sin número de alumnos estimados."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Matriz",
+      "mensaje": "ITIID 1-1: sin número de alumnos estimados."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Matriz",
+      "mensaje": "ITIID 1-2: sin número de alumnos estimados."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Matriz",
+      "mensaje": "ITIID 1-3: sin número de alumnos estimados."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Matriz",
+      "mensaje": "ITIID 3-1: sin número de alumnos estimados."
+    },
+    {
+      "nivel": "info",
+      "tema": "Docentes",
+      "mensaje": "'Janeth' (disponibilidad) se tomó como 'Jameth' (asignaturas)."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Docentes",
+      "mensaje": "Con disponibilidad pero sin asignaturas registradas (se ignoran): Pendiente"
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Docentes",
+      "mensaje": "Sin disponibilidad registrada; no se les asignan clases: Christan, GERARDO, IRIS, Shey, Ramiro, Federico"
+    },
+    {
+      "nivel": "info",
+      "tema": "Materias",
+      "mensaje": "'BASE DE DATOS EN LA NUBE' (Roberto) se tomó como 'BASES DE DATOS EN LA NUBE'."
+    },
+    {
+      "nivel": "info",
+      "tema": "Materias",
+      "mensaje": "'BASE DE DATOS EN LA NUBE' (Alberto) se tomó como 'BASES DE DATOS EN LA NUBE'."
+    },
+    {
+      "nivel": "info",
+      "tema": "Materias",
+      "mensaje": "'DESARROLLO DEL PENSAMIENTO Y TOMA DE DECISIONES' (Alejandro) se tomó como 'DESARROLLO DELPENSAMIENTO Y TOMA DE DECISIONES'."
+    },
+    {
+      "nivel": "info",
+      "tema": "Materias",
+      "mensaje": "'DESARROLLO DEL PENSAMIENTO Y TOMA DE DECISIONES' (Jameth) se tomó como 'DESARROLLO DELPENSAMIENTO Y TOMA DE DECISIONES'."
+    },
+    {
+      "nivel": "info",
+      "tema": "Materias",
+      "mensaje": "'DESARROLLO DEL PENSAMIENTO Y TOMA DE DECISIONES' (IRIS) se tomó como 'DESARROLLO DELPENSAMIENTO Y TOMA DE DECISIONES'."
+    },
+    {
+      "nivel": "info",
+      "tema": "Materias",
+      "mensaje": "Asignaturas de docentes que no están en la Matriz de este periodo (si alguna es la misma materia con otro nombre, agréguela a alias_materias.json): APLICACIONES WEB ORIENTADAS A SERVICIOS, BASES DE DATOS AVANZADAS, CONMUTACIÓN Y ENRUTAMIENTO DE REDES, CÁLCULO DIFERENCIAL, ECUACIONES DIFERENCIALES, ESTÁNDARES Y MÉTRICAS PARA EL DESARROLLO DE SOFTWARE, EVALUACIÓN DE PROYECTOS DE TECNOLOGÍA, GESTIÓN DE PROYECTOS DE TECNOLOGÍA, HABILIDADES SOCIOEMOCIONALES Y MANEJO DE CONFLICTOS, INFORMÁTICA FORENSE, INTERNET DE LAS COSAS, LIDERAZGO DE EQUIPOS DE ALTO DESEMPEÑO, OPTATIVA II, PROBABILIDAD Y ESTADÍSTICA, PROGRAMACIÓN ESTRUCTURADA, PROGRAMACIÓN PARA INTELIGENCIA ARTIFICIAL, PROYECTO INTEGRADOR II, PROYECTO INTEGRADOR III, SISTEMAS OPERATIVOS"
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Turnos",
+      "mensaje": "Sin turno definido; se usa 'matutino': ITIID 4-3"
+    },
+    {
+      "nivel": "error",
+      "tema": "Docentes",
+      "mensaje": "ITIID Inmersión · ALGORITMOS Y PROGRAMACIÓN: ningún docente habilitado con disponibilidad. Se usa 'Por asignar · Algoritmos Y Programación (ITIID Inmersión)'."
+    },
+    {
+      "nivel": "error",
+      "tema": "Docentes",
+      "mensaje": "ITIID Inmersión · HABILIDADES PARA APRENDER: ningún docente habilitado con disponibilidad. Se usa 'Por asignar · Habilidades Para Aprender (ITIID Inmersión)'."
+    },
+    {
+      "nivel": "error",
+      "tema": "Docentes",
+      "mensaje": "ITIID Inmersión · TRIGONOMETRÍA Y GEOMETRÍA ANALÍTICA: ningún docente habilitado con disponibilidad. Se usa 'Por asignar · Trigonometría Y Geometría Analítica (ITIID Inmersión)'."
+    },
+    {
+      "nivel": "error",
+      "tema": "Docentes",
+      "mensaje": "ITIID Inmersión · ARITMÉTICA Y ÁLGEBRA: ningún docente habilitado con disponibilidad. Se usa 'Por asignar · Aritmética Y Álgebra (ITIID Inmersión)'."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Inglés",
+      "mensaje": "ITIID 1-1: la Matriz lista INGLÉS I (5 h) pero no hay franja de inglés; no se programa (lo gestiona Idiomas)."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Inglés",
+      "mensaje": "ITIID 4-1: la Matriz dice 'Sin Ingles' pero hay franja de inglés registrada; se respeta la franja."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Inglés",
+      "mensaje": "ITIID 4-3: la Matriz lista INGLÉS IV (5 h) pero no hay franja de inglés; no se programa (lo gestiona Idiomas)."
+    },
+    {
+      "nivel": "error",
+      "tema": "Docentes",
+      "mensaje": "ITIID 7-1 · HABILIDADES GERENCIALES: ningún docente habilitado con disponibilidad. Se usa 'Por asignar · Habilidades Gerenciales (ITIID 7-1)'."
+    },
+    {
+      "nivel": "error",
+      "tema": "Docentes",
+      "mensaje": "ITIID 7-2 · HABILIDADES GERENCIALES: ningún docente habilitado con disponibilidad. Se usa 'Por asignar · Habilidades Gerenciales (ITIID 7-2)'."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Factibilidad",
+      "mensaje": "Israel: demanda esperada 13 h y disponibilidad 10 h."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Factibilidad",
+      "mensaje": "Lidia: demanda esperada 18 h y disponibilidad 15 h."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Factibilidad",
+      "mensaje": "Jameth: demanda esperada 14 h y disponibilidad 8 h."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Factibilidad",
+      "mensaje": "Mascorro: demanda esperada 14 h y disponibilidad 10 h."
+    },
+    {
+      "nivel": "aviso",
+      "tema": "Factibilidad",
+      "mensaje": "Gloria: demanda esperada 15 h y disponibilidad 10 h."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "easytimes/escenarios",
+  "version": "1.0",
+  "descripcion": "Pesos de los criterios blandos. Mismo modelo, distintos pesos: A prioriza a los estudiantes, B a los docentes y C busca el equilibrio. El validador usa estos mismos pesos para calcular la penalización blanda.",
+  "criterios": {
+    "horas_muertas_grupo": "Horas libres entre clases de un grupo en un día",
+    "jornada_excesiva_grupo": "Horas por encima del máximo diario del grupo",
+    "fuera_de_turno": "Horas de clase fuera del turno del grupo",
+    "distribucion_semanal": "Días que le faltan a una materia para quedar repartida en la semana",
+    "bloques_partidos": "Horas de una materia en el mismo día que no quedan seguidas",
+    "huecos_docente": "Horas libres entre clases de un docente en un día",
+    "carga_docente": "Desviación de la carga de cada docente respecto a la carga media",
+    "prioridad_docente": "Horas asignadas a docentes con prioridad baja para la materia",
+    "preferencias_docente": "Horas que caen en franjas que el docente pidió evitar",
+    "tipo_aula": "Horas en un tipo de aula distinto al preferido",
+    "estabilidad_aula": "Aulas distintas que usa un grupo, más allá de la primera"
+  },
+  "escenarios": {
+    "A": {
+      "nombre": "Prioridad estudiantes",
+      "pesos": {
+        "horas_muertas_grupo": 10, "jornada_excesiva_grupo": 8, "fuera_de_turno": 6,
+        "distribucion_semanal": 4, "bloques_partidos": 4, "huecos_docente": 1,
+        "carga_docente": 1, "prioridad_docente": 1, "preferencias_docente": 2,
+        "tipo_aula": 3, "estabilidad_aula": 3
+      }
+    },
+    "B": {
+      "nombre": "Prioridad docentes",
+      "pesos": {
+        "horas_muertas_grupo": 2, "jornada_excesiva_grupo": 2, "fuera_de_turno": 2,
+        "distribucion_semanal": 1, "bloques_partidos": 2, "huecos_docente": 10,
+        "carga_docente": 5, "prioridad_docente": 6, "preferencias_docente": 10,
+        "tipo_aula": 2, "estabilidad_aula": 1
+      }
+    },
+    "C": {
+      "nombre": "Equilibrio",
+      "pesos": {
+        "horas_muertas_grupo": 6, "jornada_excesiva_grupo": 5, "fuera_de_turno": 4,
+        "distribucion_semanal": 3, "bloques_partidos": 3, "huecos_docente": 5,
+        "carga_docente": 3, "prioridad_docente": 3, "preferencias_docente": 5,
+        "tipo_aula": 3, "estabilidad_aula": 2
+      }
+    }
+  },
+  "parametros": {
+    "max_horas_materia_por_dia": 2,
+    "max_horas_grupo_por_dia": 8,
+    "prioridad_por_defecto": 3,
+    "docentes_sin_disponibilidad": "excluir",
+    "peso_violacion_dura": 100000
+  }
+}

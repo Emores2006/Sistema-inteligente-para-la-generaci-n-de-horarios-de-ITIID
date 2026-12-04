@@ -1,0 +1,7 @@
+{
+  "schema": "easytimes/preferencias_docentes",
+  "version": "1.0",
+  "descripcion": "Restricciones y preferencias adicionales de docentes. Aquí escribirá el LLM extractor (R5) tras revisión humana. Tipos soportados: 'no_disponible' (dura), 'evitar' (blanda), 'preferir' (blanda). 'dias' usa LU..VI; 'bloques' usa los id de bloques_horarios.json (vacío = todo el día).",
+  "ejemplo": { "docente": "Diego", "tipo": "evitar", "dias": ["VI"], "bloques": [10, 11], "peso": 1, "origen": "texto: 'prefiero no dar clases viernes por la tarde'" },
+  "preferencias": []
+}

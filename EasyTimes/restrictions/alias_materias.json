@@ -1,0 +1,8 @@
+{
+  "schema": "easytimes/alias_materias",
+  "version": "1.0",
+  "descripcion": "Nombres alternos de una misma materia entre hojas. Clave: nombre como aparece en AsignaturasXDocente; valor: nombre como aparece en la Matriz. Las diferencias de acentos, plurales, artículos y espacios ya se resuelven solas; aquí solo van los casos que no.",
+  "alias": {
+    "FORMULACION DE PROYECTOS DE TECNOLOGIAS DE LA INFORMACION": "FORMULACIÓN DE PROYECTOS DE TECNOLOGÍA"
+  }
+}

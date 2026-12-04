@@ -1,0 +1,124 @@
+{
+  "schema": "easytimes/franjas_ingles",
+  "version": "1.0",
+  "descripcion": "Franjas de inglés ya ocupadas por grupo. Son bloques fijos: el generador de horarios no puede asignar otras clases al grupo en estas franjas.",
+  "fuente": {
+    "archivo": "requirements/20263 PlaneaciónITIAula.xlsx",
+    "hoja": "Franjas inglés"
+  },
+  "periodo": "SEP-DIC 2026",
+  "programa": "ITI",
+  "dias": [
+    { "id": "LU", "nombre": "Lunes" },
+    { "id": "MA", "nombre": "Martes" },
+    { "id": "MI", "nombre": "Miércoles" },
+    { "id": "JU", "nombre": "Jueves" },
+    { "id": "VI", "nombre": "Viernes" }
+  ],
+  "turnos": {
+    "matutino": {
+      "bloques": [
+        { "id": "M1", "inicio": "07:00", "fin": "07:55" },
+        { "id": "M2", "inicio": "07:55", "fin": "08:50" },
+        { "id": "M3", "inicio": "08:50", "fin": "09:45" },
+        { "id": "M4", "inicio": "09:45", "fin": "10:40" },
+        { "id": "M5", "inicio": "11:10", "fin": "12:05" },
+        { "id": "M6", "inicio": "12:05", "fin": "13:00" },
+        { "id": "M7", "inicio": "13:00", "fin": "13:55" }
+      ],
+      "recesos": [
+        { "entre": ["M4", "M5"], "inicio": "10:40", "fin": "11:10", "horas_inferidas": true }
+      ]
+    },
+    "vespertino": {
+      "bloques": [
+        { "id": "V1", "inicio": "13:00", "fin": "13:54" },
+        { "id": "V2", "inicio": "14:00", "fin": "14:54" },
+        { "id": "V3", "inicio": "14:55", "fin": "15:50" },
+        { "id": "V4", "inicio": "15:50", "fin": "16:44" },
+        { "id": "V5", "inicio": "16:45", "fin": "17:39" },
+        { "id": "V6", "inicio": "18:00", "fin": "18:54" },
+        { "id": "V7", "inicio": "18:55", "fin": "19:49" },
+        { "id": "V8", "inicio": "19:50", "fin": "20:44" }
+      ],
+      "recesos": [
+        { "entre": ["V5", "V6"], "inicio": "17:39", "fin": "18:00", "horas_inferidas": true }
+      ]
+    }
+  },
+  "grupos": [
+    {
+      "grupo": "ITI 1-1",
+      "turno": "matutino",
+      "tiene_ingles": false,
+      "nota": "sin inglés",
+      "franjas_ingles": []
+    },
+    {
+      "grupo": "ITI 1-2",
+      "turno": "matutino",
+      "tiene_ingles": true,
+      "franjas_ingles": [
+        { "dias": ["LU", "MA", "MI", "JU", "VI"], "bloque": "M2", "inicio": "07:55", "fin": "08:50", "docente": "Carlos" }
+      ]
+    },
+    {
+      "grupo": "ITI 1-3",
+      "turno": "matutino",
+      "tiene_ingles": true,
+      "franjas_ingles": [
+        { "dias": ["LU", "MA", "MI", "JU", "VI"], "bloque": "M2", "inicio": "07:55", "fin": "08:50", "docente": "Miguel" }
+      ]
+    },
+    {
+      "grupo": "ITI 4-1",
+      "turno": "matutino",
+      "tiene_ingles": true,
+      "franjas_ingles": [
+        { "dias": ["LU", "MA", "MI", "JU", "VI"], "bloque": "M3", "inicio": "08:50", "fin": "09:45", "docente": "Prado" }
+      ]
+    },
+    {
+      "grupo": "ITI 4-2",
+      "turno": "matutino",
+      "tiene_ingles": true,
+      "franjas_ingles": [
+        { "dias": ["LU", "MA", "MI", "JU", "VI"], "bloque": "M3", "inicio": "08:50", "fin": "09:45", "docente": "Miguel" }
+      ]
+    },
+    {
+      "grupo": "ITI 7-1",
+      "turno": "matutino",
+      "tiene_ingles": true,
+      "franjas_ingles": [
+        { "dias": ["LU", "MA", "MI", "JU", "VI"], "bloque": "M4", "inicio": "09:45", "fin": "10:40", "docente": "Claudia" }
+      ]
+    },
+    {
+      "grupo": "ITI 7-2",
+      "turno": "matutino",
+      "tiene_ingles": true,
+      "franjas_ingles": [
+        { "dias": ["LU", "MA", "MI", "JU", "VI"], "bloque": "M4", "inicio": "09:45", "fin": "10:40", "docente": "Pablo" }
+      ]
+    },
+    {
+      "grupo": "ITI INMERSION",
+      "turno": "vespertino",
+      "tiene_ingles": true,
+      "franjas_ingles": [
+        { "dias": ["LU", "MA", "MI", "JU", "VI"], "bloque": "V1", "inicio": "13:00", "fin": "13:54", "docente": "Jonathan" }
+      ]
+    },
+    {
+      "grupo": "ITI 3-1",
+      "turno": "vespertino",
+      "comparte_con": ["ISA"],
+      "nota": "En la hoja, la tabla de este grupo empieza en el bloque 14:00-14:54 (no lista 13:00-13:54).",
+      "tiene_ingles": true,
+      "franjas_ingles": [
+        { "dias": ["LU", "MA", "MI", "JU", "VI"], "bloque": "V4", "inicio": "15:50", "fin": "16:44", "docente": "Ericka" }
+      ]
+    }
+  ]
+}
